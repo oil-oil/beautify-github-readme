@@ -125,6 +125,17 @@ Uses a dark monochrome gate-chain hero and a real `wf_begin` session card to sho
 
 Combines a project-native SVG hero, real desktop screenshots, and a dual-model workflow diagram to explain how VoxCPM2 voice creation and IndexTTS2 line performance form a local dubbing studio. / 用项目原生 SVG 首屏、真实桌面截图和双模型工作流图，说明 VoxCPM2 声音创建与 IndexTTS2 台词表演如何组成一间本地配音室。
 
+
+### [prd-to-prototype](https://github.com/Jerry0114/prd-to-prototype)
+
+<p align="center">
+  <a href="https://github.com/Jerry0114/prd-to-prototype">
+    <img src="https://raw.githubusercontent.com/Jerry0114/prd-to-prototype/main/assets/readme/hero.png" width="100%" alt="prd-to-prototype README hero">
+  </a>
+</p>
+
+Combines a project-native cobalt hybrid hero (two human confirmation gates feeding real desktop viewer and mobile app prototypes), a five-stage workflow diagram, and four offline design-system specimens to present an AI Skill that turns Markdown PRDs into interactive HTML prototypes with module annotations. / 用知觉蓝混合式首图（两次人工确认接入真实桌面查看器与移动端原型）、五步流程图及四套离线设计规范示意卡，展示将 Markdown PRD 转为带模块标注的可交互 HTML 原型的 AI Skill。
+
 ---
 
 ## Creative & Interactive · 创意与交互项目
