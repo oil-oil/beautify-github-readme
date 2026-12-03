@@ -135,6 +135,15 @@ Combines a project-native SVG hero, real desktop screenshots, and a dual-model w
 </p>
 
 Pairs a purple textart.sh ASCII heading banner with a live terminal step-preview card, a three-tier safety guardrail comparison, and a four-stage disk-verification diagram for a plain-English file orchestration CLI. / 用紫色 textart.sh 风格 ASCII 标题横幅配合真实终端干跑预览卡、三级风险护栏对比图与四步磁盘核验工作流，介绍一款面向非技术用户的自然语言文件整理与多步任务编排 CLI。
+### [prd-to-prototype](https://github.com/Jerry0114/prd-to-prototype)
+
+<p align="center">
+  <a href="https://github.com/Jerry0114/prd-to-prototype">
+    <img src="https://raw.githubusercontent.com/Jerry0114/prd-to-prototype/main/assets/readme/hero.png" width="100%" alt="prd-to-prototype README hero">
+  </a>
+</p>
+
+Combines a project-native cobalt hybrid hero (two human confirmation gates feeding real desktop viewer and mobile app prototypes), a five-stage workflow diagram, and four offline design-system specimens to present an AI Skill that turns Markdown PRDs into interactive HTML prototypes with module annotations. / 用知觉蓝混合式首图（两次人工确认接入真实桌面查看器与移动端原型）、五步流程图及四套离线设计规范示意卡，展示将 Markdown PRD 转为带模块标注的可交互 HTML 原型的 AI Skill。
 
 ---
 
