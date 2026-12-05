@@ -145,6 +145,16 @@ Pairs a purple textart.sh ASCII heading banner with a live terminal step-preview
 
 Combines a project-native cobalt hybrid hero (two human confirmation gates feeding real desktop viewer and mobile app prototypes), a five-stage workflow diagram, and four offline design-system specimens to present an AI Skill that turns Markdown PRDs into interactive HTML prototypes with module annotations. / 用知觉蓝混合式首图（两次人工确认接入真实桌面查看器与移动端原型）、五步流程图及四套离线设计规范示意卡，展示将 Markdown PRD 转为带模块标注的可交互 HTML 原型的 AI Skill。
 
+### [graph-canvas-ai](https://github.com/heiye-vn/graph-canvas-ai)
+
+<p align="center">
+  <a href="https://github.com/heiye-vn/graph-canvas-ai">
+    <img src="https://raw.githubusercontent.com/heiye-vn/graph-canvas-ai/main/assets/readme/hero.svg" width="100%" alt="graph-canvas-ai README hero">
+  </a>
+</p>
+
+Pairs a project-native light-panel / dark-stage workbench SVG hero with a four-stage LangGraph human-in-the-loop interrupt state diagram, a document-as-truth contract board, and widescreen editor captures for a natural-language multi-layer AI image editor. / 用浅色控制面与深色画布舞台结合的项目原生 SVG 首图、四阶段 LangGraph 人机中断确认状态机图、存结构不存像素契约图及宽屏编辑器实机截图，介绍一款自然语言驱动的多图层 AI 图像编辑工作台。
+
 ---
 
 ## Creative & Interactive · 创意与交互项目
