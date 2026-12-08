@@ -155,6 +155,17 @@ Combines a project-native cobalt hybrid hero (two human confirmation gates feedi
 
 Pairs a project-native light-panel / dark-stage workbench SVG hero with a four-stage LangGraph human-in-the-loop interrupt state diagram, a document-as-truth contract board, and widescreen editor captures for a natural-language multi-layer AI image editor. / 用浅色控制面与深色画布舞台结合的项目原生 SVG 首图、四阶段 LangGraph 人机中断确认状态机图、存结构不存像素契约图及宽屏编辑器实机截图，介绍一款自然语言驱动的多图层 AI 图像编辑工作台。
 
+
+### [VitaBridge](https://github.com/Loo1015/VitaBridge)
+
+<p align="center">
+  <a href="https://github.com/Loo1015/VitaBridge">
+    <img src="https://raw.githubusercontent.com/Loo1015/VitaBridge/master/assets/readme/en/hero.gif" width="100%" alt="VitaBridge README hero">
+  </a>
+</p>
+
+Pairs a looping real-device hero GIF (wearable & smart-scale sync to live weigh-in capture and AI feedback) with a 3×2 showcase grid, dual-theme architecture SVGs, and bilingual localized assets for an open-source Android wearable companion with a remote MCP Server. / 用循环实机演示动图首屏（穿戴与体脂秤直连、实时称重捕获与 AI 反馈）、3×2 界面展示墙、浅深色双主题架构 SVG 与全套中英隔离配图，介绍一款自带远程 MCP Server 的开源 Android 穿戴健康数据桥。
+
 ---
 
 ## Creative & Interactive · 创意与交互项目
