@@ -15,18 +15,20 @@ The hero should answer the first two. The next module should provide proof.
 Use this sequence unless the repository has a stronger information need:
 
 ```text
-Value → Proof → Mechanism → First use → Detail
+Value → Proof → Install & first use → Core outcomes
 ```
 
 Do not begin with architecture, contributor instructions, a command, or a long table of contents when the project is unfamiliar.
 
 ## Editing rules
 
+- Focus on two questions above everything else: **what this repository does for the user** and **how to install and start using it**.
+- Omit by default unless the user explicitly asks for developer docs: local verification/test sections (`npm test`, check scripts), internal or AI-agent-only CLI command lists ("Common commands"), directory structure tables, flag dumps, and implementation details.
 - Replace internal jargon with a concrete outcome.
-- Explain the mechanism once; remove repeated versions of the same promise.
-- Put the shortest working install path before advanced configuration.
-- Keep limitations visible when they affect user choice.
-- Prefer one example that succeeds end-to-end over many disconnected snippets.
+- Put the shortest working install path before optional setup details.
+- Keep prerequisites minimal (one short sentence when needed).
+- Prefer direct, plain-language usage examples over disconnected internal snippets.
+- In showcase grids, keep framing flat and open; avoid nesting cards inside outer bordered containers.
 - Use “we” or direct language when it reduces distance, but do not fake community size.
 
 ## Visual-to-text division

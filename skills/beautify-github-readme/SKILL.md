@@ -93,15 +93,13 @@ Decide how deeply the README needs to change:
 
 Use the smallest change inside README mode that can produce a meaningful improvement. Rebuild the reading order only when the selected scope requires it. A strong default is:
 
-1. Hero: name + plain-language value.
-2. Proof: screenshots, outputs, or a showcase wall.
-3. What it is: one short explanation.
-4. Why it is different: mechanism, not slogans.
-5. How it works: a short process or architecture.
-6. How to use: install + first command.
-7. Limits, compatibility, license, or contribution details when relevant.
+1. Hero: name + plain-language value (what this project does for the user).
+2. Proof: real screenshots, outputs, or a clean showcase wall (avoid nested box-inside-box containers).
+3. Install & first use: the shortest install command + 1–3 plain-language usage examples.
+4. Core capabilities: concise user-facing outcomes, not slogans or internals.
+5. Minimal prerequisites and license when relevant.
 
-Put the example before the long explanation. Remove repeated promises and internal implementation detail that does not help adoption.
+Put what the project does and how to install/use it front and center. **Omit by default** unless the user explicitly asks for contributor/developer docs: local verification or test commands (`npm test`, dev checks), "Common commands" / internal script cheat sheets meant for AI agents or maintainers, repository directory trees, flag/API dumps, and deep implementation details. Keep technical instructions inside `SKILL.md`, `AGENTS.md`, or dedicated docs—not the root README.
 
 #### Asset-only mode
 
