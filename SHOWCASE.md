@@ -155,6 +155,16 @@ Combines a project-native cobalt hybrid hero (two human confirmation gates feedi
 
 Pairs a project-native light-panel / dark-stage workbench SVG hero with a four-stage LangGraph human-in-the-loop interrupt state diagram, a document-as-truth contract board, and widescreen editor captures for a natural-language multi-layer AI image editor. / 用浅色控制面与深色画布舞台结合的项目原生 SVG 首图、四阶段 LangGraph 人机中断确认状态机图、存结构不存像素契约图及宽屏编辑器实机截图，介绍一款自然语言驱动的多图层 AI 图像编辑工作台。
 
+### [ShuMaster](https://github.com/homerlamlam/ShuMaster)
+
+<p align="center">
+  <a href="https://github.com/homerlamlam/ShuMaster">
+    <img src="https://raw.githubusercontent.com/homerlamlam/ShuMaster/main/assets/readme/hero.gif" width="100%" alt="ShuMaster README hero">
+  </a>
+</p>
+
+Pairs a warm-cream animated hybrid hero (reusing the repo's hand-drawn seagull-and-fries mascot with live diagnostic and paired-score preview cards), a real-engine offline report showcase board, and a four-stage workflow strip to present a zero-server local AI Skill auditor and paired benchmark tool. / 用暖纸底动效混合首图（复用仓库手绘海鸥叼薯条插画与体检/配对示例卡）、内置离线报告引擎实拍拼板和四步流程图，介绍一款零服务端、纯本机的 AI Skill 静态体检与开关配对跑分工具。
+
 ---
 
 ## Creative & Interactive · 创意与交互项目
