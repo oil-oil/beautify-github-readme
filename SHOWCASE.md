@@ -45,6 +45,17 @@ Builds its hero from a committed impact run in the repo itself: one symbol, its 
 
 Uses a unified warm-paper drafting SVG system with the native T3 mark, a terminology before/after ledger, and a three-column architecture strip to introduce a Simplified Chinese community preview of T3 Code. / 用统一的暖纸制图 SVG 视觉系统、术语精校对照表和三栏机制图，介绍 T3 Code 简体中文社区预览版。
 
+
+### [flupbot](https://github.com/flupapp/bot)
+
+<p align="center">
+  <a href="https://github.com/flupapp/bot">
+    <img src="https://raw.githubusercontent.com/flupapp/bot/main/assets/brand/flup-bot.banner.dark.svg" width="100%" alt="flupbot README hero">
+  </a>
+</p>
+
+Uses a dark-mode SVG hero banner and a concise in-chat command table to introduce a Twitch chat bot from flup.app. / 用暗色模式 SVG 首图横幅和简洁的聊天指令表，介绍一个来自 flup.app 的 Twitch 聊天机器人。
+
 ---
 
 ## AI & Agent Projects · AI 与 Agent 项目
