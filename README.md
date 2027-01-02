@@ -1,5 +1,5 @@
 <p align="right">
-  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文（含 Oil Book / Oil UI / Oil Studio 实战案例）</a> · <a href="./README.ja.md">日本語</a>
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文（含 Oil Book / Oil UI / Oil Studio 实战案例）</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ar.md">العربية</a>
 </p>
 
 <p align="center">
