@@ -177,6 +177,16 @@ Pairs a project-native light-panel / dark-stage workbench SVG hero with a four-s
 
 Pairs a looping real-device hero GIF (wearable & smart-scale sync to live weigh-in capture and AI feedback) with a 3×2 showcase grid, dual-theme architecture SVGs, and bilingual localized assets for an open-source Android wearable companion with a remote MCP Server. / 用循环实机演示动图首屏（穿戴与体脂秤直连、实时称重捕获与 AI 反馈）、3×2 界面展示墙、浅深色双主题架构 SVG 与全套中英隔离配图，介绍一款自带远程 MCP Server 的开源 Android 穿戴健康数据桥。
 
+### [ShuMaster](https://github.com/homerlamlam/ShuMaster)
+
+<p align="center">
+  <a href="https://github.com/homerlamlam/ShuMaster">
+    <img src="https://raw.githubusercontent.com/homerlamlam/ShuMaster/main/assets/readme/hero.gif" width="100%" alt="ShuMaster README hero">
+  </a>
+</p>
+
+Pairs a warm-cream animated hybrid hero (reusing the repo's hand-drawn seagull-and-fries mascot with live diagnostic and paired-score preview cards), a real-engine offline report showcase board, and a four-stage workflow strip to present a zero-server local AI Skill auditor and paired benchmark tool. / 用暖纸底动效混合首图（复用仓库手绘海鸥叼薯条插画与体检/配对示例卡）、内置离线报告引擎实拍拼板和四步流程图，介绍一款零服务端、纯本机的 AI Skill 静态体检与开关配对跑分工具。
+
 ---
 
 ## Creative & Interactive · 创意与交互项目
