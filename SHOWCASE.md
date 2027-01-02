@@ -45,6 +45,17 @@ Builds its hero from a committed impact run in the repo itself: one symbol, its 
 
 Uses a unified warm-paper drafting SVG system with the native T3 mark, a terminology before/after ledger, and a three-column architecture strip to introduce a Simplified Chinese community preview of T3 Code. / 用统一的暖纸制图 SVG 视觉系统、术语精校对照表和三栏机制图，介绍 T3 Code 简体中文社区预览版。
 
+
+### [sztu-md2pdf](https://github.com/sztuopenhardware/sztu-md2pdf)
+
+<p align="center">
+  <a href="https://github.com/sztuopenhardware/sztu-md2pdf">
+    <img src="https://raw.githubusercontent.com/sztuopenhardware/sztu-md2pdf/main/assets/readme/hero.svg" width="100%" alt="sztu-md2pdf README hero">
+  </a>
+</p>
+
+Pairs a project-native drafting-paper SVG hero (`doc.md` to A4 documents and A3 lecture posters), a four-stage shared Web/CLI WASM pipeline diagram, and live light/dark/poster workbench captures for a zero-upload Markdown-to-PDF suite covering 15 SZTU official templates. / 用项目原生制图纸风格 SVG 首图（展示 `doc.md` 经 Typst WASM 输出 A4 文档与 A3 讲座海报）、四步 Web/CLI 同核编译流水线图及论文/海报实机截图，介绍覆盖深圳技术大学 4 大模块 15 类官方模板的零上传本地排版工作台。
+
 ---
 
 ## AI & Agent Projects · AI 与 Agent 项目
